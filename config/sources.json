@@ -84,7 +84,7 @@
     "name": "NanoSaurus",
     "enabled_public": true,
     "homepage": "https://www.nanosaurus.org/",
-    "download_url": "https://www.nanosaurus.org/api/query",
+    "download_url": "https://www.nanosaurus.org/api/public/query",
     "pagination": "nanosaurus_api",
     "adapter": "nanosaurus",
     "license": "Public entries available through the NanoSaurus open-access service; retain attribution and verify current terms",
